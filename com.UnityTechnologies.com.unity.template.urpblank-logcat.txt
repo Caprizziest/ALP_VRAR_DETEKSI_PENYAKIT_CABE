@@ -1,0 +1,1253 @@
+0001/01/01 00:00:00.000 -1 -1 Info  --------- beginning of main
+2025/12/11 10:35:38.830 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 26s(f:0 m:0 s:0 k:0 z:26021) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:38.879 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:39.212 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:39.531 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:39.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 27s(f:0 m:0 s:0 k:0 z:27016) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:39.848 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:40.178 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:40.566 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:40.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 28s(f:0 m:0 s:0 k:0 z:28016) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:40.830 27296 569 Info native I0000 00:00:1765420540.830791     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=26 ransac_inlier_ratio=0.0424837 for duration: 99.77ms.
+2025/12/11 10:35:40.883 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:41.163 27296 588 Info native I0000 00:00:1765420541.163424     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailed current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7889084016498 camera_index: 0 pose_based_map_tracking: false num_structure_matches: 0
+2025/12/11 10:35:41.208 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:41.605 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:41.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 29s(f:0 m:0 s:0 k:0 z:29015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:42.003 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:42.380 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:42.739 27296 588 Info native I0000 00:00:1765420542.738928     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailed current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7890680336498 camera_index: 0 pose_based_map_tracking: false num_structure_matches: 0
+2025/12/11 10:35:42.785 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:42.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 30s(f:0 m:0 s:0 k:0 z:30015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:43.174 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:43.558 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:43.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 31s(f:0 m:0 s:0 k:0 z:31015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:43.901 27296 588 Info native I0000 00:00:1765420543.901815     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailed current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7891844319831 camera_index: 0 pose_based_map_tracking: false num_structure_matches: 0
+2025/12/11 10:35:43.952 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:44.218 27296 541 Info native I0000 00:00:1765420544.218124     541 performance_monitor.cc:116] Event: FeatureExtraction is taking too long, it took 110.643ms
+2025/12/11 10:35:44.342 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:44.736 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:44.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 32s(f:0 m:0 s:0 k:0 z:32015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:45.036 27296 588 Info native I0000 00:00:1765420545.036126     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailed current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7892975046498 camera_index: 0 pose_based_map_tracking: false num_structure_matches: 0
+2025/12/11 10:35:45.134 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:45.543 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:45.822 27296 588 Info native I0000 00:00:1765420545.822117     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailed current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7893773206498 camera_index: 0 pose_based_map_tracking: true num_structure_matches: 1
+2025/12/11 10:35:45.823 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 33s(f:0 m:0 s:0 k:0 z:33015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:45.934 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:46.339 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:46.613 27296 588 Info native I0000 00:00:1765420546.613386     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailed current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7894571366498 camera_index: 0 pose_based_map_tracking: false num_structure_matches: 0
+2025/12/11 10:35:46.750 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:46.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 34s(f:0 m:0 s:0 k:0 z:34015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:47.141 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:47.332 27296 569 Info native I0000 00:00:1765420547.332440     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=28 ransac_inlier_ratio=0.061674 for duration: 99.77ms.
+2025/12/11 10:35:47.528 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:47.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 35s(f:0 m:0 s:0 k:0 z:35015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:47.883 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:48.211 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:48.598 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:48.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 36s(f:0 m:0 s:0 k:0 z:36015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:48.969 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:49.353 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:49.753 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:49.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 37s(f:0 m:0 s:0 k:0 z:37015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:50.155 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:50.532 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:50.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 38s(f:0 m:0 s:0 k:0 z:38015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:50.917 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:51.319 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:51.710 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:51.813 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 39s(f:0 m:0 s:0 k:0 z:39005) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:52.097 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:52.228 27296 541 Info native I0000 00:00:1765420552.228077     541 performance_monitor.cc:116] Event: FeatureExtraction is taking too long, it took 110.568ms
+2025/12/11 10:35:52.534 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:52.823 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 40s(f:0 m:0 s:0 k:0 z:40015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:52.904 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:53.301 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:53.695 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:53.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 41s(f:0 m:0 s:0 k:0 z:41015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:54.081 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:54.462 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:54.824 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 42s(f:0 m:0 s:0 k:0 z:42015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:54.838 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:55.219 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:55.611 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:55.702 27296 569 Info native I0000 00:00:1765420555.701930     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=65 ransac_inlier_ratio=0.081864 for duration: 199.54ms.
+2025/12/11 10:35:55.823 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 43s(f:0 m:0 s:0 k:0 z:43015) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:55.992 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006736     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=9 ransac_inlier_ratio=0.01125 for duration: 498.85ms.
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006823     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 13 / 111), in VIO update for duration: 99.77ms Min ratio: 0.2
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006852     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7903949746498
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006864     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7903951089666
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006875     569 vio_fault_detector.cc:54] bias:  0.041481  0.108372 0.0704476  0.00131174 -0.00815168  -0.0114712
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006908     569 vio_fault_detector.cc:57] accel_bias_variance:  0.00071508 0.000638824 0.000593391
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006925     569 vio_fault_detector.cc:61] gyro_bias_variance:  2.1976e-07 4.70396e-07 3.49184e-07
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006942     569 vio_fault_detector.cc:66] imu_transform_sensor: 200  0.00634976   0.0131367 -0.00524246  -0.707387   0.706821 0.00178275 0.00223188
+2025/12/11 10:35:56.006 27296 569 Info native I0000 00:00:1765420556.006970     569 vio_fault_detector.cc:72] camera_intrinsics: 200 469.938 470.039 323.154 239.769
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.006992     569 vio_fault_detector.cc:76] global_velocity_imu:  -0.147036   0.049937 -0.0270436
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.007010     569 vio_fault_detector.cc:79] global_velocity_imu_variance: 1.01835e-05 5.42624e-06 5.28632e-06
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.007026     569 vio_fault_detector.cc:84] global_pose_imu_variance: 4.92449e-06 4.52466e-06 3.89219e-05 7.10909e-06 1.23043e-05 7.38961e-06
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.007047     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:    0.996375      1.0051     1.00386  -0.0157391  0.00626306   0.0109578     1.00116     1.00237    0.990407 -0.00336527  -0.0076976 0.000656999  0.00473274 -0.00288659  -0.0109847   -0.999924
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.007085     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance: 2.61811e-06 3.56641e-06 3.81386e-06 2.90387e-06 3.51441e-06 5.58136e-06 3.96746e-06 4.92448e-06 3.56117e-06 5.56508e-06 3.64625e-06 5.30087e-06 4.84561e-06  3.2588e-06 3.28371e-06
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.007118     569 vio_fault_detector.cc:94] adf_t_vio: -0.00506703   0.0249069 -0.00908135
+2025/12/11 10:35:56.007 27296 569 Info native I0000 00:00:1765420556.007132     569 vio_fault_detector.cc:97] adf_t_vio_covariance:           0           0  1.1749e-05 5.13413e-06 1.31227e-05 8.50087e-06
+2025/12/11 10:35:56.132 27296 569 Info native I0000 00:00:1765420556.132008     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:35:56.363 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:56.669 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:56.829 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 44s(f:0 m:0 s:0 k:0 z:44020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:56.847 27296 569 Info native I0000 00:00:1765420556.847202     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=29 ransac_inlier_ratio=0.03625 for duration: 133.026667ms.
+2025/12/11 10:35:56.860 27296 587 Info native I0000 00:00:1765420556.860863     587 visual_inertial_wls.cc:715] [M] Local loop closures: 140
+2025/12/11 10:35:56.966 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:57.061 27296 587 Info native I0000 00:00:1765420557.061042     587 viwls_optimization.cc:1432] [M] MAP SOLVE: Iterations: 5, Cost: 3.073342e+04 -> 4.150056e+02, Reason: USER_SUCCESS
+2025/12/11 10:35:57.135 27296 587 Info native I0000 00:00:1765420557.134753     587 pose_manager.cc:391] [PoseManager] ViwlsMapUpdateCallback: for map id: fe934fa1-05da-2aa0-99c0-2950f99430fa num_optimizations: 2
+2025/12/11 10:35:57.135 27296 587 Info native I0000 00:00:1765420557.135296     587 pose_node_graph.cc:802] [PoseNodeGraph] Created a new map pose node: Id:fe934fa1-05da-2aa0-99c0-2950f99430fa opt:2 node:4902844353406038708
+2025/12/11 10:35:57.306 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:57.386 27296 588 Info native I0000 00:00:1765420557.385978     588 localization_manager_impl.cc:1108] [MLOC] NCam_Verified results of kLocalizationFullMap -  id_of_current_map: fe934fa1-05da-2aa0-99c0-2950f99430fa timestamp_ns: 7905313269831 camera_index: 0 num_inlier_points: 8 inlier_ratio: 0.210526 previous_geometric_verification_status: kFailed curr_adf_T_vio: q = [x: 3.05957e-08, y: -1.8476e-08, z: 0.0119887, w: 0.999928], p = [x: 0.00493798, y: 0.0336284, z: -0.062769]
+2025/12/11 10:35:57.488 27296 558 Info native I0000 00:00:1765420557.488359     558 pose_manager.cc:364] World pose node changing to MapId:fe934fa1-05da-2aa0-99c0-2950f99430fa with 2 opt.
+2025/12/11 10:35:57.493 27296 588 Info native I0000 00:00:1765420557.492782     588 localization_manager_impl.cc:808] [MLOC] RunQueryOrTracking on kMapTracking mode.  prev_geometric_verification_status_: kFailedMapTrackingAndSuccessfulFullQuery current_adf: fe934fa1-05da-2aa0-99c0-2950f99430fa image_timestamp_ns: 7905413039831 camera_index: 0 pose_based_map_tracking: false num_structure_matches: 0
+2025/12/11 10:35:57.664 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:57.776 27296 541 Info native I0000 00:00:1765420557.776914     541 performance_monitor.cc:116] Event: FeatureExtraction is taking too long, it took 110.71ms
+2025/12/11 10:35:57.813 27296 569 Info native I0000 00:00:1765420557.813897     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=29 ransac_inlier_ratio=0.0454545 for duration: 138.026667ms.
+2025/12/11 10:35:57.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 45s(f:0 m:0 s:0 k:0 z:45018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:57.984 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:58.313 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:58.767 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:58.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 46s(f:0 m:0 s:0 k:0 z:46018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:35:59.122 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:59.437 27296 569 Info native I0000 00:00:1765420559.437300     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=85 ransac_inlier_ratio=0.10625 for duration: 99.77ms.
+2025/12/11 10:35:59.479 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:59.790 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:35:59.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 47s(f:0 m:0 s:0 k:0 z:47018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:00.107 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:00.413 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:00.740 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:00.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 48s(f:0 m:0 s:0 k:0 z:48018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:01.103 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:01.444 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:01.809 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:01.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 49s(f:0 m:0 s:0 k:0 z:49018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:02.189 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:02.515 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:02.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 50s(f:0 m:0 s:0 k:0 z:50019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:02.893 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:03.297 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:03.673 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:03.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 51s(f:0 m:0 s:0 k:0 z:51018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:04.048 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:04.422 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:04.801 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:04.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 52s(f:0 m:0 s:0 k:0 z:52018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:05.188 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:05.553 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:05.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 53s(f:0 m:0 s:0 k:0 z:53018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:05.890 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:06.268 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:06.631 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:06.836 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 54s(f:0 m:0 s:0 k:0 z:54028) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:06.954 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:07.316 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:07.673 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:07.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 55s(f:0 m:0 s:0 k:0 z:55018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:08.051 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:08.416 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:08.809 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:08.828 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 56s(f:0 m:0 s:0 k:0 z:56019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:09.209 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:09.592 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:09.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 57s(f:0 m:0 s:0 k:0 z:57018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:09.957 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:10.301 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:10.700 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:10.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 58s(f:0 m:0 s:0 k:0 z:58018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:11.080 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:11.455 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:11.822 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:11.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 59s(f:0 m:0 s:0 k:0 z:59018) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:12.143 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:12.515 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:12.838 27296 348 Debug AudioTrackImpl [audioTrackData] isLongTimeZeroData out of time 60S 18mS , no related active track
+2025/12/11 10:36:12.838 27296 348 Debug AudioTrackImpl isLongTimeZeroData noteMuteAudioInNeed(0) 
+2025/12/11 10:36:12.920 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:13.026 27296 569 Info native I0000 00:00:1765420573.026482     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=70 ransac_inlier_ratio=0.0875 for duration: 99.77ms.
+2025/12/11 10:36:13.288 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:13.614 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:13.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 1s(f:0 m:0 s:0 k:0 z:1000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:13.968 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:14.277 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:14.582 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:14.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 2s(f:0 m:0 s:0 k:0 z:2000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:14.902 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:15.285 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:15.607 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:15.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 3s(f:0 m:0 s:0 k:0 z:3000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:15.911 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:16.098 27296 587 Info native I0000 00:00:1765420576.098351     587 viwls_optimization.cc:1432] [M] MAP SOLVE: Iterations: 6, Cost: 8.867510e+04 -> 5.162650e+02, Reason: USER_SUCCESS
+2025/12/11 10:36:16.190 27296 587 Info native I0000 00:00:1765420576.190161     587 pose_manager.cc:391] [PoseManager] ViwlsMapUpdateCallback: for map id: fe934fa1-05da-2aa0-99c0-2950f99430fa num_optimizations: 3
+2025/12/11 10:36:16.190 27296 587 Info native I0000 00:00:1765420576.190251     587 pose_node_graph.cc:802] [PoseNodeGraph] Created a new map pose node: Id:fe934fa1-05da-2aa0-99c0-2950f99430fa opt:3 node:4902844353406038251
+2025/12/11 10:36:16.222 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:16.536 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:16.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 4s(f:0 m:0 s:0 k:0 z:4000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:16.841 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:17.172 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:17.536 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:17.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 5s(f:0 m:0 s:0 k:0 z:5000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:17.869 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:18.236 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:18.553 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:18.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 6s(f:0 m:0 s:0 k:0 z:6000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:18.863 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:19.184 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:19.570 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:19.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 7s(f:0 m:0 s:0 k:0 z:7000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:19.896 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:20.252 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:20.576 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:20.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 8s(f:0 m:0 s:0 k:0 z:8000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:20.915 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:21.220 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:21.544 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:21.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 9s(f:0 m:0 s:0 k:0 z:9000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:21.930 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:22.282 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:22.574 27296 569 Info native I0000 00:00:1765420582.574741     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=5 ransac_inlier_ratio=0.217391 for duration: 99.77ms.
+2025/12/11 10:36:22.650 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:22.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 10s(f:0 m:0 s:0 k:0 z:10000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:22.907 27296 569 Info native I0000 00:00:1765420582.907285     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=2 ransac_inlier_ratio=0.0243902 for duration: 427.336666ms.
+2025/12/11 10:36:22.968 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.013987     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 0 / 3), in VIO update for duration: 227.796666ms Min ratio: 0.2
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014128     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7930954159831
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014159     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7930953160756
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014173     569 vio_fault_detector.cc:54] bias: -0.0219737    0.18872  0.0431442  0.00183206 -0.00737848   -0.012571
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014217     569 vio_fault_detector.cc:57] accel_bias_variance: 0.000453191 0.000373754 0.000365182
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014236     569 vio_fault_detector.cc:61] gyro_bias_variance: 3.17701e-07  2.6955e-07 3.82057e-07
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014253     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014281     569 vio_fault_detector.cc:72] camera_intrinsics: 200 472.103 471.713 322.273 239.361
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014305     569 vio_fault_detector.cc:76] global_velocity_imu:   0.272621 -0.0735888  0.0398373
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014324     569 vio_fault_detector.cc:79] global_velocity_imu_variance: 2.87012e-05  2.5785e-05 1.39987e-05
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014342     569 vio_fault_detector.cc:84] global_pose_imu_variance: 6.06243e-06 5.35789e-06 3.84104e-05 9.90116e-06  1.3628e-05 8.79532e-06
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014366     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:     1.00112     1.00697     1.00142  -0.0135859    0.008728   0.0114738     1.00067    0.996482    0.991921  0.00292242 -0.00183574 -0.00354883  0.00597144 -0.00313465 -0.00772846   -0.999947
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014406     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance: 1.85351e-06 2.87697e-06 2.61453e-06 2.16164e-06 2.49612e-06 3.93983e-06 2.70698e-06 2.01731e-06 2.86207e-06 2.27414e-06 2.74235e-06 2.71473e-06 3.29178e-06 2.48276e-06 2.07224e-06
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014441     569 vio_fault_detector.cc:94] adf_t_vio: -0.0065364  0.0219856 -0.0077078
+2025/12/11 10:36:23.014 27296 569 Info native I0000 00:00:1765420583.014460     569 vio_fault_detector.cc:97] adf_t_vio_covariance:           0           0 1.00671e-05 4.86704e-06 1.26839e-05 7.78278e-06
+2025/12/11 10:36:23.089 27296 569 Info native I0000 00:00:1765420583.089004     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:36:23.335 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:23.428 27296 569 Info native I0000 00:00:1765420583.428828     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=11 ransac_inlier_ratio=0.0381944 for duration: 99.77ms.
+2025/12/11 10:36:23.741 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:23.847 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 11s(f:0 m:0 s:0 k:0 z:11020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:24.116 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:24.507 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:24.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 12s(f:0 m:0 s:0 k:0 z:12001) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:24.934 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:25.332 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:25.720 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:25.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 13s(f:0 m:0 s:0 k:0 z:13020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:26.119 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:26.489 27296 569 Info native I0000 00:00:1765420586.489586     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=44 ransac_inlier_ratio=0.055 for duration: 99.77ms.
+2025/12/11 10:36:26.520 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:26.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 14s(f:0 m:0 s:0 k:0 z:14000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:26.900 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:27.268 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:27.646 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:27.848 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 15s(f:0 m:0 s:0 k:0 z:15022) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:28.025 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:28.340 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:28.670 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:28.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 16s(f:0 m:0 s:0 k:0 z:16000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:29.097 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:29.493 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:29.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 17s(f:0 m:0 s:0 k:0 z:17001) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:29.868 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:30.260 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:30.636 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:30.847 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 18s(f:0 m:0 s:0 k:0 z:18020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:31.002 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:31.379 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:31.751 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:31.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 19s(f:0 m:0 s:0 k:0 z:19020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:32.135 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:32.530 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:32.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 20s(f:0 m:0 s:0 k:0 z:20000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:32.914 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:33.303 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:33.677 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:33.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 21s(f:0 m:0 s:0 k:0 z:21019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:34.054 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:34.375 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:34.734 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:34.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 22s(f:0 m:0 s:0 k:0 z:22019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:35.066 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:35.431 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:35.755 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:35.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 23s(f:0 m:0 s:0 k:0 z:23000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:36.132 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:36.505 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:36.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 24s(f:0 m:0 s:0 k:0 z:24000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:36.905 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:37.189 27296 587 Info native I0000 00:00:1765420597.188968     587 viwls_optimization.cc:1432] [M] MAP SOLVE: Iterations: 5, Cost: 1.231479e+04 -> 5.863338e+02, Reason: USER_SUCCESS
+2025/12/11 10:36:37.282 27296 587 Info native I0000 00:00:1765420597.282687     587 pose_manager.cc:391] [PoseManager] ViwlsMapUpdateCallback: for map id: fe934fa1-05da-2aa0-99c0-2950f99430fa num_optimizations: 4
+2025/12/11 10:36:37.282 27296 587 Info native I0000 00:00:1765420597.282847     587 pose_node_graph.cc:802] [PoseNodeGraph] Created a new map pose node: Id:fe934fa1-05da-2aa0-99c0-2950f99430fa opt:4 node:4902844353406041890
+2025/12/11 10:36:37.291 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:37.666 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:37.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 25s(f:0 m:0 s:0 k:0 z:25000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:38.044 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:38.422 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:38.816 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:38.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 26s(f:0 m:0 s:0 k:0 z:26020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:39.190 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:39.590 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:39.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 27s(f:0 m:0 s:0 k:0 z:27000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:39.961 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:40.343 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:40.738 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:40.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 28s(f:0 m:0 s:0 k:0 z:28000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:41.116 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:41.506 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:41.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 29s(f:0 m:0 s:0 k:0 z:29019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:41.901 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:42.271 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:42.661 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:42.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 30s(f:0 m:0 s:0 k:0 z:30020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:43.046 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:43.422 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:43.824 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:43.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 31s(f:0 m:0 s:0 k:0 z:31020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:44.194 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:44.568 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:44.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 32s(f:0 m:0 s:0 k:0 z:32000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:44.953 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:45.344 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:45.722 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:45.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 33s(f:0 m:0 s:0 k:0 z:33000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:46.109 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:46.485 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:46.815 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:46.847 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 34s(f:0 m:0 s:0 k:0 z:34020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:47.213 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:47.582 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:47.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 35s(f:0 m:0 s:0 k:0 z:35000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:47.971 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:48.355 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:48.727 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:48.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 36s(f:0 m:0 s:0 k:0 z:36019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:49.140 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:49.527 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:49.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 37s(f:0 m:0 s:0 k:0 z:37019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:49.899 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:50.282 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:50.660 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:50.845 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 38s(f:0 m:0 s:0 k:0 z:38019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:51.053 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:51.453 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:51.844 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:51.847 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 39s(f:0 m:0 s:0 k:0 z:39021) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:52.244 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:52.636 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:52.845 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 40s(f:0 m:0 s:0 k:0 z:40019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:53.016 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:53.410 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:53.819 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:53.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 41s(f:0 m:0 s:0 k:0 z:41019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:54.209 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:54.604 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:54.828 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 42s(f:0 m:0 s:0 k:0 z:42001) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:54.990 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:55.379 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:55.771 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:55.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 43s(f:0 m:0 s:0 k:0 z:43019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:56.151 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:56.547 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:56.845 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 44s(f:0 m:0 s:0 k:0 z:44019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:56.920 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:57.331 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:57.725 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:57.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 45s(f:0 m:0 s:0 k:0 z:45019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:58.102 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:58.504 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:58.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 46s(f:0 m:0 s:0 k:0 z:46019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:36:58.956 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:59.329 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:59.713 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:36:59.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 47s(f:0 m:0 s:0 k:0 z:47000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:00.085 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:00.430 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:00.814 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:00.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 48s(f:0 m:0 s:0 k:0 z:48019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:01.180 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:01.536 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:01.844 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:01.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 49s(f:0 m:0 s:0 k:0 z:49020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:02.191 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:02.549 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:02.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 50s(f:0 m:0 s:0 k:0 z:50019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:02.875 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:03.144 27296 569 Info native I0000 00:00:1765420623.144508     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=5 ransac_inlier_ratio=0.0299401 for duration: 332.566667ms.
+2025/12/11 10:37:03.258 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:03.434 27296 569 Info native I0000 00:00:1765420623.434566     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=3 ransac_inlier_ratio=0.00570342 for duration: 631.876667ms.
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554457     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 0 / 9), in VIO update for duration: 199.54ms Min ratio: 0.2
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554652     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7971494036498
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554678     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7971493981223
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554694     569 vio_fault_detector.cc:54] bias: -0.00100671    0.220883   0.0327225    0.001832 -0.00913566  -0.0126162
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554743     569 vio_fault_detector.cc:57] accel_bias_variance: 0.000552875 0.000292168 0.000455265
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554771     569 vio_fault_detector.cc:61] gyro_bias_variance:  2.2983e-07  4.3157e-07 3.17164e-07
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554799     569 vio_fault_detector.cc:66] imu_transform_sensor: 200  0.00690387   0.0150842 -0.00595165   -0.70825   0.705947 0.00124206 0.00430639
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554847     569 vio_fault_detector.cc:72] camera_intrinsics: 200 472.314 473.489 323.193 239.364
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554877     569 vio_fault_detector.cc:76] global_velocity_imu: 0.0696703 -0.299009 -0.235949
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554904     569 vio_fault_detector.cc:79] global_velocity_imu_variance: 1.09415e-05 9.84834e-06 1.91755e-05
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554928     569 vio_fault_detector.cc:84] global_pose_imu_variance: 6.53258e-06 6.03915e-06 5.12876e-05 9.21411e-06  1.3639e-05 1.03205e-05
+2025/12/11 10:37:03.554 27296 569 Info native I0000 00:00:1765420623.554955     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:     1.00168     1.01035     1.00061  -0.0127076   0.0081306   0.0107274     1.00014    0.995358    0.992822  0.00155255 -0.00278064 -0.00611253  0.00755399 -0.00308512 -0.00782216   -0.999936
+2025/12/11 10:37:03.555 27296 569 Info native I0000 00:00:1765420623.555004     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance: 1.64724e-06 2.57453e-06 2.04518e-06 1.85358e-06 2.18546e-06 3.33491e-06 2.07777e-06 1.66436e-06 2.56468e-06 1.85612e-06 2.31838e-06 2.27788e-06 2.87014e-06 2.21861e-06 1.86566e-06
+2025/12/11 10:37:03.555 27296 569 Info native I0000 00:00:1765420623.555049     569 vio_fault_detector.cc:94] adf_t_vio: -0.00624211   0.0193558 -0.00509219
+2025/12/11 10:37:03.555 27296 569 Info native I0000 00:00:1765420623.555069     569 vio_fault_detector.cc:97] adf_t_vio_covariance:           0           0 9.16969e-06 4.69316e-06 1.24987e-05 7.43994e-06
+2025/12/11 10:37:03.635 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:03.652 27296 569 Info native I0000 00:00:1765420623.652591     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:37:03.684 27296 587 Info native I0000 00:00:1765420623.684925     587 viwls_optimization.cc:1432] [M] MAP SOLVE: Iterations: 5, Cost: 3.923283e+03 -> 6.417346e+02, Reason: USER_SUCCESS
+2025/12/11 10:37:03.733 27296 569 Info native I0000 00:00:1765420623.733329     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=5 ransac_inlier_ratio=0.147059 for duration: 931.186667ms.
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830403     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 0 / 11), in VIO update for duration: 498.85ms Min ratio: 0.2
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830516     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7971793346498
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830546     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7971793291223
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830565     569 vio_fault_detector.cc:54] bias: -0.00100671    0.220883   0.0327225    0.001832 -0.00913566  -0.0126162
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830611     569 vio_fault_detector.cc:57] accel_bias_variance: 0.000555977  0.00029527 0.000458368
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830633     569 vio_fault_detector.cc:61] gyro_bias_variance: 2.66286e-07 4.68027e-07 3.53621e-07
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830653     569 vio_fault_detector.cc:66] imu_transform_sensor: 200  0.00690387   0.0150842 -0.00595165   -0.70825   0.705947 0.00124206 0.00430639
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830686     569 vio_fault_detector.cc:72] camera_intrinsics: 200 472.314 473.489 323.193 239.364
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830715     569 vio_fault_detector.cc:76] global_velocity_imu:  0.138472 -0.229887 0.0149728
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830739     569 vio_fault_detector.cc:79] global_velocity_imu_variance: 3.22347e-05 4.35472e-05 6.87587e-05
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830760     569 vio_fault_detector.cc:84] global_pose_imu_variance: 6.78867e-06 6.15966e-06 5.20004e-05 1.43612e-05 1.73006e-05 1.80018e-05
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830787     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:     1.00168     1.01035     1.00061  -0.0127076   0.0081306   0.0107274     1.00014    0.995358    0.992822  0.00155255 -0.00278064 -0.00611253  0.00755399 -0.00308512 -0.00782216   -0.999936
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830835     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance: 1.64727e-06 2.57456e-06 2.04521e-06 1.85361e-06 2.18549e-06 3.33494e-06  2.0778e-06 1.66439e-06 2.56471e-06 1.85615e-06 2.31841e-06 2.27791e-06 2.87017e-06 2.21864e-06 1.86569e-06
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830876     569 vio_fault_detector.cc:94] adf_t_vio: -0.00624211   0.0193558 -0.00509219
+2025/12/11 10:37:03.830 27296 569 Info native I0000 00:00:1765420623.830894     569 vio_fault_detector.cc:97] adf_t_vio_covariance:           0           0 9.16969e-06 4.69316e-06 1.24987e-05 7.43994e-06
+2025/12/11 10:37:03.831 27296 560 Warn native W0000 00:00:1765420623.831868     560 schedule_queue_spins_thread.h:99] [HT] MTC_mapping data queue size: 6
+2025/12/11 10:37:03.836 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 51s(f:0 m:0 s:0 k:0 z:51009) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:03.836 27296 587 Info native I0000 00:00:1765420623.836631     587 pose_manager.cc:391] [PoseManager] ViwlsMapUpdateCallback: for map id: fe934fa1-05da-2aa0-99c0-2950f99430fa num_optimizations: 5
+2025/12/11 10:37:03.836 27296 587 Info native I0000 00:00:1765420623.836766     587 pose_node_graph.cc:802] [PoseNodeGraph] Created a new map pose node: Id:fe934fa1-05da-2aa0-99c0-2950f99430fa opt:5 node:4902844353406041433
+2025/12/11 10:37:03.934 27296 569 Info native I0000 00:00:1765420623.934025     569 vio_fault_detector.cc:66] imu_transform_sensor: 200  0.00690387   0.0150842 -0.00595165   -0.70825   0.705947 0.00124206 0.00430639
+2025/12/11 10:37:04.050 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:04.092 27296 569 Warn native W0000 00:00:1765420624.092099     569 vio_fault_detector.cc:413] [VioFaultDetector] Fault: Lack of valid visual measurements for duration: 1.230496667s>=1.2s
+2025/12/11 10:37:04.092 27296 569 Warn native W0000 00:00:1765420624.092273     569 vio_estimator.cc:1582] [VioEstimator] VIO is at fault conditions, wait for reset. Current timestamp in ns = 7971992886498 ns, Ralph timestamp in ns = 7971992886498
+2025/12/11 10:37:04.092 27296 569 Warn native W0000 00:00:1765420624.092318     569 vio_estimator.cc:1069] [VioEstimator] Resetting VIO at timestamp = 7971992886498 ns.
+2025/12/11 10:37:04.141 27296 587 Info native I0000 00:00:1765420624.141375     587 data_manager.cc:89] [M] VisualInertialState is kNotTracking. Reset the map.
+2025/12/11 10:37:04.141 27296 587 Info native I0000 00:00:1765420624.141549     587 multi_map_manager.cc:370] [M] MultiMapManager added a new inactive map with id fe934fa1-05da-2aa0-99c0-2950f99430fa, 52 non-marginalized keyframes, and 443 landmarks.
+2025/12/11 10:37:04.148 27296 587 Info native I0000 00:00:1765420624.148902     587 multi_map_manager.cc:388] [M] MultiMapManager has 1 adfs in adf_graph and owns 1 maps (0 persistent maps and 0 inactive maps).
+2025/12/11 10:37:04.150 27296 587 Info native I0000 00:00:1765420624.150889     587 visual_inertial_wls.cc:205] [M] Initializing VisualInertialWLS with viwls_config_.enable_loop_closure: true
+2025/12/11 10:37:04.151 27296 587 Info native I0000 00:00:1765420624.151035     587 visual_inertial_wls.cc:209] [M] Initializing VisualInertialWLS with viwls_config_.run_pgo_before_bundle_adjustment: false
+2025/12/11 10:37:04.164 27296 569 Info native I0000 00:00:1765420624.164412     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972092656498 ns.
+2025/12/11 10:37:04.165 27296 587 Info native I0000 00:00:1765420624.165171     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.232 27296 569 Info native I0000 00:00:1765420624.232077     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972197426498 ns.
+2025/12/11 10:37:04.232 27296 587 Info native I0000 00:00:1765420624.232821     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.335 27296 569 Info native I0000 00:00:1765420624.335867     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972297196498 ns.
+2025/12/11 10:37:04.337 27296 587 Info native I0000 00:00:1765420624.337414     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.419 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:04.436 27296 569 Info native I0000 00:00:1765420624.436666     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972396966498 ns.
+2025/12/11 10:37:04.438 27296 587 Info native I0000 00:00:1765420624.438690     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.549 27296 569 Info native I0000 00:00:1765420624.549623     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972529993165 ns.
+2025/12/11 10:37:04.550 27296 587 Info native I0000 00:00:1765420624.550482     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.652 27296 569 Info native I0000 00:00:1765420624.652364     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972629763165 ns.
+2025/12/11 10:37:04.653 27296 587 Info native I0000 00:00:1765420624.653725     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.756 27296 569 Info native I0000 00:00:1765420624.756099     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972729533165 ns.
+2025/12/11 10:37:04.758 27296 587 Info native I0000 00:00:1765420624.758117     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.808 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:04.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 52s(f:0 m:0 s:0 k:0 z:52000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:04.849 27296 569 Info native I0000 00:00:1765420624.849038     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972824303165 ns.
+2025/12/11 10:37:04.850 27296 587 Info native I0000 00:00:1765420624.849957     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:04.947 27296 569 Info native I0000 00:00:1765420624.947582     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7972924073165 ns.
+2025/12/11 10:37:04.948 27296 587 Info native I0000 00:00:1765420624.948523     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.088 27296 569 Info native I0000 00:00:1765420625.088197     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973057099831 ns.
+2025/12/11 10:37:05.089 27296 587 Info native I0000 00:00:1765420625.089112     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.127 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:05.231 27296 569 Info native I0000 00:00:1765420625.230983     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973156869831 ns.
+2025/12/11 10:37:05.232 27296 587 Info native I0000 00:00:1765420625.232097     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.293 27296 569 Info native I0000 00:00:1765420625.293375     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973256639831 ns.
+2025/12/11 10:37:05.294 27296 587 Info native I0000 00:00:1765420625.294237     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.394 27296 569 Info native I0000 00:00:1765420625.394251     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973356409831 ns.
+2025/12/11 10:37:05.395 27296 587 Info native I0000 00:00:1765420625.395780     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.456 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:05.506 27296 569 Info native I0000 00:00:1765420625.506395     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973456179831 ns.
+2025/12/11 10:37:05.507 27296 587 Info native I0000 00:00:1765420625.507359     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.590 27296 569 Info native I0000 00:00:1765420625.590670     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973555949831 ns.
+2025/12/11 10:37:05.591 27296 587 Info native I0000 00:00:1765420625.591532     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.688 27296 569 Info native I0000 00:00:1765420625.688457     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973655719831 ns.
+2025/12/11 10:37:05.689 27296 587 Info native I0000 00:00:1765420625.689758     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.810 27296 569 Info native I0000 00:00:1765420625.810709     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973755489831 ns.
+2025/12/11 10:37:05.812 27296 587 Info native I0000 00:00:1765420625.812422     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 53s(f:0 m:0 s:0 k:0 z:53001) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:05.831 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:05.889 27296 569 Info native I0000 00:00:1765420625.889912     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973855259831 ns.
+2025/12/11 10:37:05.891 27296 587 Info native I0000 00:00:1765420625.891049     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:05.993 27296 569 Info native I0000 00:00:1765420625.993224     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7973955029831 ns.
+2025/12/11 10:37:05.994 27296 587 Info native I0000 00:00:1765420625.994484     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:06.141 27296 569 Info native I0000 00:00:1765420626.141830     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7974088056498 ns.
+2025/12/11 10:37:06.155 27296 569 Error native E0000 00:00:1765420626.155008     569 vio_initializer.cc:864] INTERNAL: [SSBA Initialization] Failed: Image has too few landmarks. [Required: 9, Actual: 0].; 
+2025/12/11 10:37:06.155 27296 569 Error native  Initializer's SSBA failed to produce a valid output.
+2025/12/11 10:37:06.155 27296 569 Error native === Source Location Trace: ===
+2025/12/11 10:37:06.155 27296 569 Error native third_party/redwood/perception/odometry/visual_inertial_initialization/bundle_adjustment_initializer.cc:233
+2025/12/11 10:37:06.155 27296 587 Info native I0000 00:00:1765420626.155469     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:06.239 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:06.252 27296 569 Info native I0000 00:00:1765420626.252847     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7974221083165 ns.
+2025/12/11 10:37:06.270 27296 569 Error native E0000 00:00:1765420626.270389     569 vio_initializer.cc:864] INTERNAL: [SSBA Initialization] Failed: Image has too few landmarks. [Required: 9, Actual: 0].; 
+2025/12/11 10:37:06.270 27296 569 Error native  Initializer's SSBA failed to produce a valid output.
+2025/12/11 10:37:06.270 27296 569 Error native === Source Location Trace: ===
+2025/12/11 10:37:06.270 27296 569 Error native third_party/redwood/perception/odometry/visual_inertial_initialization/bundle_adjustment_initializer.cc:233
+2025/12/11 10:37:06.270 27296 587 Info native I0000 00:00:1765420626.270911     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:06.397 27296 541 Info native I0000 00:00:1765420626.397788     541 performance_monitor.cc:116] Event: FeatureExtraction is taking too long, it took 110.06ms
+2025/12/11 10:37:06.404 27296 569 Info native I0000 00:00:1765420626.404183     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7974354109831 ns.
+2025/12/11 10:37:06.420 27296 569 Error native E0000 00:00:1765420626.420568     569 vio_initializer.cc:864] INTERNAL: [SSBA Initialization] Failed: Image has too few landmarks. [Required: 9, Actual: 0].; 
+2025/12/11 10:37:06.420 27296 569 Error native  Initializer's SSBA failed to produce a valid output.
+2025/12/11 10:37:06.420 27296 569 Error native === Source Location Trace: ===
+2025/12/11 10:37:06.420 27296 569 Error native third_party/redwood/perception/odometry/visual_inertial_initialization/bundle_adjustment_initializer.cc:233
+2025/12/11 10:37:06.422 27296 587 Info native I0000 00:00:1765420626.422249     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:06.479 27296 569 Info native I0000 00:00:1765420626.479493     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7974453879831 ns.
+2025/12/11 10:37:06.491 27296 569 Info native I0000 00:00:1765420626.491687     569 bundle_adjustment_initializer.cc:757] Intrinsic vector size for camera id:200 is 7
+2025/12/11 10:37:06.569 27296 569 Info native I0000 00:00:1765420626.569257     569 bundle_adjustment_initializer.cc:988] [SSBA Depth Refinement] Refine successfully!
+2025/12/11 10:37:06.570 27296 569 Info native I0000 00:00:1765420626.570811     569 bundle_adjustment_initialization.h:274] Number of measurements used in BA initialization for temporal landmarks: 360
+2025/12/11 10:37:06.570 27296 569 Info native I0000 00:00:1765420626.570901     569 bundle_adjustment_initialization.h:276] Number of good measurements (i.e., reprojection errors <= 3 pixels) in BA initialization for temporal landmarks: 318
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571065     569 vio_estimator.cc:356] [VioEstimator] Initialization sliding window states 
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571095     569 vio_estimator.cc:359] [VioEstimator] state 0 IMU position: [0]; [0]; [0]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571130     569 vio_estimator.cc:359] [VioEstimator] state 1 IMU position: [0.00093733]; [0.00234494]; [0.00332711]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571153     569 vio_estimator.cc:359] [VioEstimator] state 2 IMU position: [0.00203868]; [0.00351827]; [0.00450808]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571173     569 vio_estimator.cc:359] [VioEstimator] state 3 IMU position: [0.00265866]; [0.00264188]; [0.00293422]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571189     569 vio_estimator.cc:359] [VioEstimator] state 4 IMU position: [0.00481562]; [0.00263582]; [0.00228461]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571205     569 vio_estimator.cc:359] [VioEstimator] state 5 IMU position: [0.00600251]; [0.00385963]; [0.00318233]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571219     569 vio_estimator.cc:359] [VioEstimator] state 6 IMU position: [0.00543431]; [0.00331643]; [0.0026837]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571232     569 vio_estimator.cc:365] [VioEstimator] Maintain Yaw transformation: [0.731649, -0.681681, 8.34206e-18, 0.28545]; [0.681681, 0.731649, 1.85434e-17, -0.281621]; [-1.87441e-17, -7.88061e-18, 1, -0.152522]; [0, 0, 0, 1]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571272     569 vio_estimator.cc:379] [VioEstimator] Initialization sliding window states affine MaintainYaw transformation: 
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571282     569 vio_estimator.cc:383] [VioEstimator] state 0 transformed IMU position: [0.28545]; [-0.281621]; [-0.152522]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571297     569 vio_estimator.cc:383] [VioEstimator] state 1 transformed IMU position: [0.284537]; [-0.279267]; [-0.149195]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571310     569 vio_estimator.cc:383] [VioEstimator] state 2 transformed IMU position: [0.284543]; [-0.277658]; [-0.148014]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571324     569 vio_estimator.cc:383] [VioEstimator] state 3 transformed IMU position: [0.285594]; [-0.277876]; [-0.149588]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571337     569 vio_estimator.cc:383] [VioEstimator] state 4 transformed IMU position: [0.287177]; [-0.27641]; [-0.150237]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571349     569 vio_estimator.cc:383] [VioEstimator] state 5 transformed IMU position: [0.287211]; [-0.274706]; [-0.149339]
+2025/12/11 10:37:06.571 27296 569 Info native I0000 00:00:1765420626.571364     569 vio_estimator.cc:383] [VioEstimator] state 6 transformed IMU position: [0.287165]; [-0.27549]; [-0.149838]
+2025/12/11 10:37:06.579 27296 569 Info native I0000 00:00:1765420626.579844     569 vio_estimator.cc:1483] [VioEstimator] Successful initialization at features timestamp: 7974453879831 ns, took:2.361223333s, processed frames: 23
+2025/12/11 10:37:06.639 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:06.684 27296 567 Error native E0000 00:00:1765420626.684342     567 jni_helper.cc:110] Attempt to get JNIEnv* on thread not attached to JVM
+2025/12/11 10:37:06.702 27296 557 Info native I0000 00:00:1765420626.702120     557 pose_manager.cc:326] [PoseManager] World pose node changing to new VIO pose node created: 11108092600355878238
+2025/12/11 10:37:06.704 27296 587 Warn native W0000 00:00:1765420626.704511     587 data_manager_base.cc:582] [M] Gap between data timestamps is larger than expected: 0.29931 > 0.2 seconds!
+2025/12/11 10:37:06.804 27296 561 Error native E0000 00:00:1765420626.804243     561 jni_helper.cc:110] Attempt to get JNIEnv* on thread not attached to JVM
+2025/12/11 10:37:06.827 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 54s(f:0 m:0 s:0 k:0 z:54000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:06.916 27296 565 Error native E0000 00:00:1765420626.916083     565 jni_helper.cc:110] Attempt to get JNIEnv* on thread not attached to JVM
+2025/12/11 10:37:07.032 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:07.429 27296 32714 Info native I0000 00:00:1765420627.429622   32714 session_manager.cc:223] ArPresto::Moving from ArPrestoStatus 100 to 101
+2025/12/11 10:37:07.432 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:07.648 27296 569 Info native I0000 00:00:1765420627.648635     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=23 ransac_inlier_ratio=0.0337739 for duration: 99.77ms.
+2025/12/11 10:37:07.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 55s(f:0 m:0 s:0 k:0 z:55020) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:07.851 27296 32714 Info native I0000 00:00:1765420627.851475   32714 session_manager.cc:223] ArPresto::Moving from ArPrestoStatus 101 to 100
+2025/12/11 10:37:07.853 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976003     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=7 ransac_inlier_ratio=0.0128676 for duration: 432.336667ms.
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976140     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 3 / 30), in VIO update for duration: 133.026667ms Min ratio: 0.2
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976182     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7975917173165
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976204     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7975916865338
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976220     569 vio_fault_detector.cc:54] bias: 0.000915945    0.259374   0.0304152  0.00156119 -0.00760003  -0.0106218
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976262     569 vio_fault_detector.cc:57] accel_bias_variance:  0.00202215  0.00201596 0.000436555
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976280     569 vio_fault_detector.cc:61] gyro_bias_variance: 3.85238e-07 4.18538e-07 5.54002e-07
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976299     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976332     569 vio_fault_detector.cc:72] camera_intrinsics: 200 472.263 473.929 323.389  239.38
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976360     569 vio_fault_detector.cc:76] global_velocity_imu:  0.0601814   0.202289 -0.0518668
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976379     569 vio_fault_detector.cc:79] global_velocity_imu_variance:  6.9504e-06 6.57518e-06 5.94535e-06
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976399     569 vio_fault_detector.cc:84] global_pose_imu_variance:  2.4015e-05  2.4766e-05  2.0078e-06 4.76306e-07 4.79458e-07 4.76795e-07
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976431     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:     1.00192     1.01089     1.00022  -0.0129277  0.00860595   0.0103709    0.999811    0.994992    0.992637   0.0010815 -0.00323922 -0.00621141  0.00759774 -0.00331267 -0.00785335   -0.999935
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976481     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance:  1.5745e-06 2.49963e-06 2.02394e-06 1.79889e-06 2.13354e-06  3.2836e-06 2.04659e-06 1.60371e-06 2.32048e-06 1.83487e-06 2.27492e-06 2.19837e-06 2.79365e-06 2.17051e-06 1.82163e-06
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976524     569 vio_fault_detector.cc:94] adf_t_vio: 0 0 0
+2025/12/11 10:37:07.976 27296 569 Info native I0000 00:00:1765420627.976541     569 vio_fault_detector.cc:97] adf_t_vio_covariance: 0 0 0 0 0 0
+2025/12/11 10:37:08.180 27296 569 Info native I0000 00:00:1765420628.180448     569 vio_fault_detector.cc:66] imu_transform_sensor: 200  0.00658766   0.0156212 -0.00586464  -0.708229   0.705968 0.00144623 0.00433977
+2025/12/11 10:37:08.256 27296 569 Info native I0000 00:00:1765420628.255983     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=7 ransac_inlier_ratio=0.0267176 for duration: 731.646667ms.
+2025/12/11 10:37:08.310 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:08.399 27296 569 Info native I0000 00:00:1765420628.399801     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 0 / 16), in VIO update for duration: 332.566666ms Min ratio: 0.2
+2025/12/11 10:37:08.399 27296 569 Info native I0000 00:00:1765420628.399963     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7976349509831
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400004     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7976348995145
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400028     569 vio_fault_detector.cc:54] bias: 0.017168 0.264586 0.032088  0.00121262 -0.00769861  -0.0106281
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400086     569 vio_fault_detector.cc:57] accel_bias_variance: 0.00191578 0.00199586 0.00044024
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400112     569 vio_fault_detector.cc:61] gyro_bias_variance: 3.92505e-07 4.65012e-07 6.06575e-07
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400138     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400176     569 vio_fault_detector.cc:72] camera_intrinsics: 200 472.282 473.977 323.327 239.489
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400210     569 vio_fault_detector.cc:76] global_velocity_imu:  0.286945  0.353706 -0.263587
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400235     569 vio_fault_detector.cc:79] global_velocity_imu_variance:  5.0155e-05 4.11296e-05 5.93231e-05
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400259     569 vio_fault_detector.cc:84] global_pose_imu_variance: 2.39654e-05 2.49293e-05 3.61362e-06 4.89248e-06 5.38542e-06 4.10131e-06
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400292     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:     1.00192     1.01052     1.00026   -0.013082  0.00849386   0.0102614    0.999814     0.99504    0.992645  0.00112696 -0.00298629 -0.00629303  0.00751445 -0.00325158 -0.00780228   -0.999936
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400348     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance: 1.57219e-06 2.46134e-06 2.02163e-06 1.68932e-06 2.12247e-06  3.2691e-06 2.04509e-06 1.60297e-06 2.32051e-06 1.82509e-06 2.25308e-06 2.18654e-06 2.78238e-06 2.16239e-06  1.7943e-06
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400400     569 vio_fault_detector.cc:94] adf_t_vio: 0 0 0
+2025/12/11 10:37:08.400 27296 569 Info native I0000 00:00:1765420628.400419     569 vio_fault_detector.cc:97] adf_t_vio_covariance: 0 0 0 0 0 0
+2025/12/11 10:37:08.526 27296 569 Info native I0000 00:00:1765420628.526558     569 vio_fault_detector.cc:66] imu_transform_sensor: 200  0.00658766   0.0156212 -0.00586464  -0.708229   0.705968 0.00144623 0.00433977
+2025/12/11 10:37:08.612 27296 569 Info native I0000 00:00:1765420628.612041     569 vio_fault_detector.cc:420] [VioFaultDetector] Not enough ransac inliers=8 ransac_inlier_ratio=0.0195122 for duration: 1.10247s.
+2025/12/11 10:37:08.707 27296 541 Info native I0000 00:00:1765420628.707081     541 performance_monitor.cc:116] Event: FeatureExtraction is taking too long, it took 110.574ms
+2025/12/11 10:37:08.709 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:08.727 27296 569 Warn native W0000 00:00:1765420628.727576     569 vio_fault_detector.cc:413] [VioFaultDetector] Fault: Lack of valid visual measurements for duration: 1.20224s>=1.2s
+2025/12/11 10:37:08.727 27296 569 Info native I0000 00:00:1765420628.727773     569 vio_fault_detector.cc:642] [VioFaultDetector] Insufficient inliers or feature ratio ( 0 / 7), in VIO update for duration: 670.133333ms Min ratio: 0.2
+2025/12/11 10:37:08.727 27296 569 Info native I0000 00:00:1765420628.727913     569 vio_fault_detector.cc:50] timestamp_ns_in_image_clock: 7976687076498
+2025/12/11 10:37:08.727 27296 569 Info native I0000 00:00:1765420628.727938     569 vio_fault_detector.cc:52]  timestamp_ns_in_imu_clock: 7976686561812
+2025/12/11 10:37:08.727 27296 569 Info native I0000 00:00:1765420628.727951     569 vio_fault_detector.cc:54] bias: 0.017168 0.264586 0.032088  0.00121262 -0.00769861  -0.0106281
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728000     569 vio_fault_detector.cc:57] accel_bias_variance:  0.00191928  0.00199936 0.000443739
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728020     569 vio_fault_detector.cc:61] gyro_bias_variance: 4.33622e-07 5.06128e-07 6.47691e-07
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728042     569 vio_fault_detector.cc:66] imu_transform_sensor: 400 0 0 0 0 0 0 1
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728073     569 vio_fault_detector.cc:72] camera_intrinsics: 200 472.282 473.977 323.327 239.489
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728103     569 vio_fault_detector.cc:76] global_velocity_imu:   0.103441 -0.0059822  -0.218612
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728127     569 vio_fault_detector.cc:79] global_velocity_imu_variance: 0.000324257 0.000307616 0.000169352
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728148     569 vio_fault_detector.cc:84] global_pose_imu_variance: 2.54521e-05 2.59602e-05 5.40324e-06 3.66896e-05 3.51282e-05  2.8027e-05
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728176     569 vio_fault_detector.cc:88] imu_scale_and_misalignment:     1.00192     1.01052     1.00026   -0.013082  0.00849386   0.0102614    0.999814     0.99504    0.992645  0.00112696 -0.00298629 -0.00629303  0.00751445 -0.00325158 -0.00780228   -0.999936
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728226     569 vio_fault_detector.cc:90] imu_scale_and_misalignment_covariance: 1.57223e-06 2.46137e-06 2.02167e-06 1.68936e-06 2.12251e-06 3.26914e-06 2.04512e-06   1.603e-06 2.32054e-06 1.82512e-06 2.25312e-06 2.18658e-06 2.78241e-06 2.16243e-06 1.79433e-06
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728274     569 vio_fault_detector.cc:94] adf_t_vio: 0 0 0
+2025/12/11 10:37:08.728 27296 569 Info native I0000 00:00:1765420628.728292     569 vio_fault_detector.cc:97] adf_t_vio_covariance: 0 0 0 0 0 0
+2025/12/11 10:37:08.728 27296 569 Warn native W0000 00:00:1765420628.728323     569 vio_estimator.cc:1582] [VioEstimator] VIO is at fault conditions, wait for reset. Current timestamp in ns = 7976687076498 ns, Ralph timestamp in ns = 7976687076498
+2025/12/11 10:37:08.728 27296 569 Warn native W0000 00:00:1765420628.728345     569 vio_estimator.cc:1069] [VioEstimator] Resetting VIO at timestamp = 7976687076498 ns.
+2025/12/11 10:37:08.768 27296 587 Info native I0000 00:00:1765420628.768905     587 data_manager.cc:89] [M] VisualInertialState is kNotTracking. Reset the map.
+2025/12/11 10:37:08.769 27296 587 Warn native W0000 00:00:1765420628.769014     587 multi_map_manager.cc:360] [M] Map fe934fa2-05da-2aa0-99a5-43296878e969 has 11 keyframes, which is less than required 25 keyframes. Refusing ownership.
+2025/12/11 10:37:08.771 27296 587 Info native I0000 00:00:1765420628.770993     587 visual_inertial_wls.cc:205] [M] Initializing VisualInertialWLS with viwls_config_.enable_loop_closure: true
+2025/12/11 10:37:08.771 27296 587 Info native I0000 00:00:1765420628.771154     587 visual_inertial_wls.cc:209] [M] Initializing VisualInertialWLS with viwls_config_.run_pgo_before_bundle_adjustment: false
+2025/12/11 10:37:08.810 27296 569 Info native I0000 00:00:1765420628.810135     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7976786846498 ns.
+2025/12/11 10:37:08.812 27296 587 Info native I0000 00:00:1765420628.812004     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:08.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 56s(f:0 m:0 s:0 k:0 z:56019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:08.905 27296 569 Info native I0000 00:00:1765420628.905101     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7976881616498 ns.
+2025/12/11 10:37:08.906 27296 587 Info native I0000 00:00:1765420628.906140     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:08.907 27296 564 Error native E0000 00:00:1765420628.907352     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7976786846498
+2025/12/11 10:37:08.907 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:08.907 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:08.907 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.003 27296 561 Error native E0000 00:00:1765420629.003577     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7976881616498
+2025/12/11 10:37:09.003 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.003 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.003 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.047 27296 569 Info native I0000 00:00:1765420629.046995     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977014643165 ns.
+2025/12/11 10:37:09.048 27296 587 Info native I0000 00:00:1765420629.048010     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.071 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:09.154 27296 569 Info native I0000 00:00:1765420629.154319     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977114413165 ns.
+2025/12/11 10:37:09.155 27296 587 Info native I0000 00:00:1765420629.155621     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.244 27296 569 Info native I0000 00:00:1765420629.244874     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977214183165 ns.
+2025/12/11 10:37:09.246 27296 587 Info native I0000 00:00:1765420629.246021     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.348 27296 569 Info native I0000 00:00:1765420629.348543     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977313953165 ns.
+2025/12/11 10:37:09.350 27296 587 Info native I0000 00:00:1765420629.350532     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.379 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:09.449 27296 569 Info native I0000 00:00:1765420629.449364     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977413723165 ns.
+2025/12/11 10:37:09.450 27296 587 Info native I0000 00:00:1765420629.450216     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.455 27296 567 Error native E0000 00:00:1765420629.455421     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977313953165
+2025/12/11 10:37:09.455 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.455 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.455 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.549 27296 561 Error native E0000 00:00:1765420629.549363     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977413723165
+2025/12/11 10:37:09.549 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.549 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.549 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.550 27296 569 Info native I0000 00:00:1765420629.550230     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977513493165 ns.
+2025/12/11 10:37:09.550 27296 587 Info native I0000 00:00:1765420629.550734     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.642 27296 569 Info native I0000 00:00:1765420629.642504     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977613263165 ns.
+2025/12/11 10:37:09.643 27296 587 Info native I0000 00:00:1765420629.643300     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.657 27296 565 Error native E0000 00:00:1765420629.657281     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977513493165
+2025/12/11 10:37:09.657 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.657 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.657 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.688 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:09.770 27296 564 Error native E0000 00:00:1765420629.770338     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977613263165
+2025/12/11 10:37:09.770 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.770 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.770 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.780 27296 569 Info native I0000 00:00:1765420629.780392     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977746289831 ns.
+2025/12/11 10:37:09.781 27296 587 Info native I0000 00:00:1765420629.781108     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 57s(f:0 m:0 s:0 k:0 z:57019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:09.867 27296 569 Info native I0000 00:00:1765420629.867243     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977846059831 ns.
+2025/12/11 10:37:09.867 27296 587 Info native I0000 00:00:1765420629.867745     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:09.881 27296 568 Error native E0000 00:00:1765420629.881132     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977746289831
+2025/12/11 10:37:09.881 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.881 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.881 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.976 27296 565 Error native E0000 00:00:1765420629.976361     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977846059831
+2025/12/11 10:37:09.976 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:09.976 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:09.976 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:09.977 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:09.983 27296 569 Info native I0000 00:00:1765420629.983159     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7977945829831 ns.
+2025/12/11 10:37:09.986 27296 587 Info native I0000 00:00:1765420629.986314     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.092 27296 565 Error native E0000 00:00:1765420630.092580     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7977945829831
+2025/12/11 10:37:10.092 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.092 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.092 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.104 27296 569 Info native I0000 00:00:1765420630.104163     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978045599831 ns.
+2025/12/11 10:37:10.104 27296 587 Info native I0000 00:00:1765420630.104642     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.170 27296 569 Info native I0000 00:00:1765420630.170633     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978145369831 ns.
+2025/12/11 10:37:10.172 27296 587 Info native I0000 00:00:1765420630.172007     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.205 27296 565 Error native E0000 00:00:1765420630.205257     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978045599831
+2025/12/11 10:37:10.205 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.205 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.205 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.270 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:10.301 27296 568 Error native E0000 00:00:1765420630.301735     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978145369831
+2025/12/11 10:37:10.301 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.301 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.301 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.313 27296 569 Info native I0000 00:00:1765420630.313737     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978278396498 ns.
+2025/12/11 10:37:10.314 27296 587 Info native I0000 00:00:1765420630.314940     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.404 27296 569 Info native I0000 00:00:1765420630.404014     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978378166498 ns.
+2025/12/11 10:37:10.404 27296 587 Info native I0000 00:00:1765420630.404496     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.411 27296 566 Error native E0000 00:00:1765420630.411685     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978278396498
+2025/12/11 10:37:10.411 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.411 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.411 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.508 27296 569 Info native I0000 00:00:1765420630.508707     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978477936498 ns.
+2025/12/11 10:37:10.509 27296 587 Info native I0000 00:00:1765420630.509258     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.510 27296 568 Error native E0000 00:00:1765420630.509980     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978378166498
+2025/12/11 10:37:10.510 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.510 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.510 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.557 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:10.602 27296 569 Info native I0000 00:00:1765420630.602547     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978577706498 ns.
+2025/12/11 10:37:10.602 27296 587 Info native I0000 00:00:1765420630.602876     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.605 27296 561 Error native E0000 00:00:1765420630.605557     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978477936498
+2025/12/11 10:37:10.605 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.605 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.605 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.700 27296 565 Error native E0000 00:00:1765420630.700306     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978577706498
+2025/12/11 10:37:10.700 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.700 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.700 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.707 27296 569 Info native I0000 00:00:1765420630.707565     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978677476498 ns.
+2025/12/11 10:37:10.708 27296 587 Info native I0000 00:00:1765420630.708165     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.798 27296 569 Info native I0000 00:00:1765420630.798306     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978777246498 ns.
+2025/12/11 10:37:10.799 27296 587 Info native I0000 00:00:1765420630.799538     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:10.805 27296 565 Error native E0000 00:00:1765420630.805561     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978677476498
+2025/12/11 10:37:10.805 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.805 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.805 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.826 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 58s(f:0 m:0 s:0 k:0 z:58000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:10.841 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:10.906 27296 567 Error native E0000 00:00:1765420630.905854     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978777246498
+2025/12/11 10:37:10.906 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:10.906 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:10.906 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:10.909 27296 569 Info native I0000 00:00:1765420630.909222     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978877016498 ns.
+2025/12/11 10:37:10.910 27296 587 Info native I0000 00:00:1765420630.910475     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.005 27296 569 Info native I0000 00:00:1765420631.005600     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7978976786498 ns.
+2025/12/11 10:37:11.005 27296 587 Info native I0000 00:00:1765420631.005912     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.007 27296 565 Error native E0000 00:00:1765420631.007067     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978877016498
+2025/12/11 10:37:11.007 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.007 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.007 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.101 27296 566 Error native E0000 00:00:1765420631.101135     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7978976786498
+2025/12/11 10:37:11.101 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.101 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.101 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.107 27296 569 Info native I0000 00:00:1765420631.107900     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979076556498 ns.
+2025/12/11 10:37:11.108 27296 587 Info native I0000 00:00:1765420631.108374     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.133 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:11.198 27296 569 Info native I0000 00:00:1765420631.197950     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979176326498 ns.
+2025/12/11 10:37:11.198 27296 587 Info native I0000 00:00:1765420631.198812     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.207 27296 567 Error native E0000 00:00:1765420631.207356     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979076556498
+2025/12/11 10:37:11.207 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.207 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.207 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.303 27296 566 Error native E0000 00:00:1765420631.303382     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979176326498
+2025/12/11 10:37:11.303 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.303 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.303 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.311 27296 569 Info native I0000 00:00:1765420631.311836     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979276096498 ns.
+2025/12/11 10:37:11.313 27296 587 Info native I0000 00:00:1765420631.313117     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.404 27296 569 Info native I0000 00:00:1765420631.403950     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979375866498 ns.
+2025/12/11 10:37:11.408 27296 565 Error native E0000 00:00:1765420631.408019     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979276096498
+2025/12/11 10:37:11.408 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.408 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.408 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.408 27296 587 Info native I0000 00:00:1765420631.408155     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.446 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:11.501 27296 569 Info native I0000 00:00:1765420631.501903     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979475636498 ns.
+2025/12/11 10:37:11.503 27296 587 Info native I0000 00:00:1765420631.503542     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.504 27296 561 Error native E0000 00:00:1765420631.504760     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979375866498
+2025/12/11 10:37:11.504 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.504 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.504 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.600 27296 564 Error native E0000 00:00:1765420631.600733     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979475636498
+2025/12/11 10:37:11.600 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.600 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.600 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.602 27296 569 Info native I0000 00:00:1765420631.602634     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979575406498 ns.
+2025/12/11 10:37:11.608 27296 587 Info native I0000 00:00:1765420631.607930     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.699 27296 568 Error native E0000 00:00:1765420631.699619     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979575406498
+2025/12/11 10:37:11.699 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.699 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.699 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.700 27296 569 Info native I0000 00:00:1765420631.700488     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979675176498 ns.
+2025/12/11 10:37:11.701 27296 587 Info native I0000 00:00:1765420631.701512     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.736 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:11.795 27296 564 Error native E0000 00:00:1765420631.795307     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979675176498
+2025/12/11 10:37:11.795 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.795 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.795 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.795 27296 569 Info native I0000 00:00:1765420631.795876     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979774946498 ns.
+2025/12/11 10:37:11.804 27296 587 Info native I0000 00:00:1765420631.803997     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:11.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 59s(f:0 m:0 s:0 k:0 z:59019) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:11.889 27296 561 Error native E0000 00:00:1765420631.889022     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979774946498
+2025/12/11 10:37:11.889 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:11.889 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:11.889 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:11.937 27296 569 Info native I0000 00:00:1765420631.937044     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7979907973165 ns.
+2025/12/11 10:37:11.937 27296 587 Info native I0000 00:00:1765420631.937634     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.016 27296 32714 Info native I0000 00:00:1765420632.016099   32714 session_manager.cc:223] ArPresto::Moving from ArPrestoStatus 100 to 101
+2025/12/11 10:37:12.017 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:12.036 27296 566 Error native E0000 00:00:1765420632.036473     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7979907973165
+2025/12/11 10:37:12.036 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.036 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.036 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.051 27296 569 Info native I0000 00:00:1765420632.051592     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980007743165 ns.
+2025/12/11 10:37:12.052 27296 587 Info native I0000 00:00:1765420632.051966     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.141 27296 569 Info native I0000 00:00:1765420632.141738     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980107513165 ns.
+2025/12/11 10:37:12.144 27296 587 Info native I0000 00:00:1765420632.144457     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.146 27296 564 Error native E0000 00:00:1765420632.146031     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980007743165
+2025/12/11 10:37:12.146 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.146 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.146 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.227 27296 569 Info native I0000 00:00:1765420632.227917     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980207283165 ns.
+2025/12/11 10:37:12.228 27296 587 Info native I0000 00:00:1765420632.228457     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.242 27296 567 Error native E0000 00:00:1765420632.242235     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980107513165
+2025/12/11 10:37:12.242 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.242 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.242 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.320 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:12.347 27296 565 Error native E0000 00:00:1765420632.347727     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980207283165
+2025/12/11 10:37:12.347 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.347 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.347 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.355 27296 569 Info native I0000 00:00:1765420632.354947     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980307053165 ns.
+2025/12/11 10:37:12.355 27296 587 Info native I0000 00:00:1765420632.355528     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.430 27296 569 Info native I0000 00:00:1765420632.430080     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980406823165 ns.
+2025/12/11 10:37:12.430 27296 587 Info native I0000 00:00:1765420632.430895     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.449 27296 565 Error native E0000 00:00:1765420632.449543     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980307053165
+2025/12/11 10:37:12.449 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.449 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.449 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.529 27296 569 Info native I0000 00:00:1765420632.529246     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980506593165 ns.
+2025/12/11 10:37:12.529 27296 587 Info native I0000 00:00:1765420632.529824     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.553 27296 567 Error native E0000 00:00:1765420632.553033     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980406823165
+2025/12/11 10:37:12.553 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.553 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.553 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.617 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:12.660 27296 569 Info native I0000 00:00:1765420632.660056     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980606363165 ns.
+2025/12/11 10:37:12.660 27296 587 Info native I0000 00:00:1765420632.660956     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.682 27296 565 Error native E0000 00:00:1765420632.682006     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980506593165
+2025/12/11 10:37:12.682 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.682 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.682 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.763 27296 569 Info native I0000 00:00:1765420632.763112     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980739389831 ns.
+2025/12/11 10:37:12.763 27296 587 Info native I0000 00:00:1765420632.763887     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.773 27296 561 Error native E0000 00:00:1765420632.773713     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980606363165
+2025/12/11 10:37:12.773 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.773 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.773 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.831 27296 348 Debug AudioTrackImpl binder call: getPackageName com.UnityTechnologies.com.unity.template.urpblank for uid 10382
+2025/12/11 10:37:12.832 27296 348 Debug mplate.urpblank send_zero_data_to_xlog appName: com.UnityTechnologies.com.unity.template.urpblank, appState: 1, scenario: playback, istrackVolumeMuted: 0, powerState: 1
+2025/12/11 10:37:12.832 27296 348 Verbose xlog_client  xlog_send  msg_id: 21
+2025/12/11 10:37:12.832 27296 348 Verbose xlog_client  xlog_send 
+2025/12/11 10:37:12.832 27296 348 Verbose xlog_client xlog_open fd = 210
+2025/12/11 10:37:12.832 27296 348 Debug xlog_client xlog_format_msg: send msg 21
+2025/12/11 10:37:12.832 27296 348 Debug xlog_client _xlog_write_flat_msg: send msg {"name":"audio_zero_data","audio_event":{"app_name":"com.UnityTechnologies.com.unity.template.urpblank", "app_state":"1", "scenario":"playback", "istrackvolumemuted":"0", "power_state":"1"},"dgt":"null","audio_ext":"null" }
+2025/12/11 10:37:12.832 27296 348 Verbose xlog_client xlog_close 210
+2025/12/11 10:37:12.847 27296 348 Debug AudioTrackImpl [audioTrackData] isLongTimeZeroData out of time 60S 19mS , no related active track
+2025/12/11 10:37:12.847 27296 348 Debug AudioTrackImpl isLongTimeZeroData noteMuteAudioInNeed(0) 
+2025/12/11 10:37:12.866 27296 569 Info native I0000 00:00:1765420632.866693     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980839159831 ns.
+2025/12/11 10:37:12.867 27296 587 Info native I0000 00:00:1765420632.867839     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.879 27296 564 Error native E0000 00:00:1765420632.879457     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980739389831
+2025/12/11 10:37:12.879 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.879 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.879 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:12.936 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:12.973 27296 569 Info native I0000 00:00:1765420632.973502     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7980938929831 ns.
+2025/12/11 10:37:12.973 27296 587 Info native I0000 00:00:1765420632.973812     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:12.975 27296 567 Error native E0000 00:00:1765420632.974973     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980839159831
+2025/12/11 10:37:12.975 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:12.975 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:12.975 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.057 27296 569 Info native I0000 00:00:1765420633.057742     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981038699831 ns.
+2025/12/11 10:37:13.058 27296 587 Info native I0000 00:00:1765420633.058159     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.072 27296 561 Error native E0000 00:00:1765420633.072672     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7980938929831
+2025/12/11 10:37:13.072 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.072 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.072 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.167 27296 569 Info native I0000 00:00:1765420633.167447     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981138469831 ns.
+2025/12/11 10:37:13.168 27296 587 Info native I0000 00:00:1765420633.168063     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.172 27296 568 Error native E0000 00:00:1765420633.172116     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981038699831
+2025/12/11 10:37:13.172 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.172 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.172 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.228 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:13.264 27296 569 Info native I0000 00:00:1765420633.264519     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981238239831 ns.
+2025/12/11 10:37:13.264 27296 587 Info native I0000 00:00:1765420633.264858     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.266 27296 567 Error native E0000 00:00:1765420633.266922     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981138469831
+2025/12/11 10:37:13.266 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.266 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.266 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.365 27296 566 Error native E0000 00:00:1765420633.365575     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981238239831
+2025/12/11 10:37:13.365 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.365 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.365 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.369 27296 569 Info native I0000 00:00:1765420633.369182     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981338009831 ns.
+2025/12/11 10:37:13.369 27296 587 Info native I0000 00:00:1765420633.369637     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.464 27296 568 Error native E0000 00:00:1765420633.464307     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981338009831
+2025/12/11 10:37:13.464 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.464 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.464 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.506 27296 569 Info native I0000 00:00:1765420633.506612     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981471036498 ns.
+2025/12/11 10:37:13.507 27296 587 Info native I0000 00:00:1765420633.507370     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.519 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:13.596 27296 569 Info native I0000 00:00:1765420633.596177     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981570806498 ns.
+2025/12/11 10:37:13.596 27296 587 Info native I0000 00:00:1765420633.596567     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.605 27296 567 Error native E0000 00:00:1765420633.605848     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981471036498
+2025/12/11 10:37:13.605 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.605 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.605 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.692 27296 569 Info native I0000 00:00:1765420633.692507     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981670576498 ns.
+2025/12/11 10:37:13.692 27296 587 Info native I0000 00:00:1765420633.692906     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.703 27296 566 Error native E0000 00:00:1765420633.703171     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981570806498
+2025/12/11 10:37:13.703 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.703 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.703 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.795 27296 569 Info native I0000 00:00:1765420633.795835     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981770346498 ns.
+2025/12/11 10:37:13.797 27296 587 Info native I0000 00:00:1765420633.797374     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.802 27296 565 Error native E0000 00:00:1765420633.801972     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981670576498
+2025/12/11 10:37:13.802 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.802 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.802 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.815 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:13.847 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 1s(f:0 m:0 s:0 k:0 z:1002) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:13.887 27296 569 Info native I0000 00:00:1765420633.887888     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981870116498 ns.
+2025/12/11 10:37:13.888 27296 587 Info native I0000 00:00:1765420633.888242     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:13.898 27296 564 Error native E0000 00:00:1765420633.898319     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981770346498
+2025/12/11 10:37:13.898 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.898 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.898 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:13.993 27296 568 Error native E0000 00:00:1765420633.992969     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981870116498
+2025/12/11 10:37:13.993 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:13.993 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:13.993 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.015 27296 569 Info native I0000 00:00:1765420634.015602     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7981969886498 ns.
+2025/12/11 10:37:14.016 27296 587 Info native I0000 00:00:1765420634.016536     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.088 27296 569 Info native I0000 00:00:1765420634.088199     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982069656498 ns.
+2025/12/11 10:37:14.088 27296 587 Info native I0000 00:00:1765420634.088784     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.101 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:14.113 27296 565 Error native E0000 00:00:1765420634.113524     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7981969886498
+2025/12/11 10:37:14.113 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.113 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.113 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.211 27296 566 Error native E0000 00:00:1765420634.211303     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982069656498
+2025/12/11 10:37:14.211 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.211 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.211 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.213 27296 569 Info native I0000 00:00:1765420634.213360     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982169426498 ns.
+2025/12/11 10:37:14.214 27296 587 Info native I0000 00:00:1765420634.214372     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.303 27296 569 Info native I0000 00:00:1765420634.303326     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982269196498 ns.
+2025/12/11 10:37:14.305 27296 587 Info native I0000 00:00:1765420634.305941     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.387 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:14.389 27296 564 Error native E0000 00:00:1765420634.389447     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982169426498
+2025/12/11 10:37:14.389 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.389 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.389 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.437 27296 569 Info native I0000 00:00:1765420634.437272     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982402223165 ns.
+2025/12/11 10:37:14.438 27296 587 Info native I0000 00:00:1765420634.438089     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.485 27296 561 Error native E0000 00:00:1765420634.485736     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982269196498
+2025/12/11 10:37:14.485 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.485 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.485 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.569 27296 569 Info native I0000 00:00:1765420634.569837     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982535249831 ns.
+2025/12/11 10:37:14.571 27296 587 Info native I0000 00:00:1765420634.570717     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.582 27296 568 Error native E0000 00:00:1765420634.582186     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982402223165
+2025/12/11 10:37:14.582 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.582 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.582 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.662 27296 569 Info native I0000 00:00:1765420634.662361     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982635019831 ns.
+2025/12/11 10:37:14.664 27296 587 Info native I0000 00:00:1765420634.664299     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.668 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:14.681 27296 561 Error native E0000 00:00:1765420634.681223     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982535249831
+2025/12/11 10:37:14.681 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.681 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.681 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.768 27296 569 Info native I0000 00:00:1765420634.767967     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982734789831 ns.
+2025/12/11 10:37:14.768 27296 587 Info native I0000 00:00:1765420634.768642     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.774 27296 565 Error native E0000 00:00:1765420634.774855     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982635019831
+2025/12/11 10:37:14.774 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.774 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.774 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 2s(f:0 m:0 s:0 k:0 z:2000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:14.855 27296 569 Info native I0000 00:00:1765420634.855773     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982834559831 ns.
+2025/12/11 10:37:14.856 27296 587 Info native I0000 00:00:1765420634.856362     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:14.872 27296 567 Error native E0000 00:00:1765420634.872159     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982734789831
+2025/12/11 10:37:14.872 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.872 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.872 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.955 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:14.971 27296 565 Error native E0000 00:00:1765420634.970744     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982834559831
+2025/12/11 10:37:14.971 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:14.971 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:14.971 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:14.978 27296 569 Info native I0000 00:00:1765420634.978845     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7982934329831 ns.
+2025/12/11 10:37:14.980 27296 587 Info native I0000 00:00:1765420634.979500     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.062 27296 569 Info native I0000 00:00:1765420635.062776     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983034099831 ns.
+2025/12/11 10:37:15.063 27296 587 Info native I0000 00:00:1765420635.063301     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.073 27296 565 Error native E0000 00:00:1765420635.073336     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7982934329831
+2025/12/11 10:37:15.073 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.073 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.073 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.156 27296 569 Info native I0000 00:00:1765420635.156602     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983133869831 ns.
+2025/12/11 10:37:15.157 27296 587 Info native I0000 00:00:1765420635.157107     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.173 27296 567 Error native E0000 00:00:1765420635.173675     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983034099831
+2025/12/11 10:37:15.173 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.173 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.173 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.267 27296 569 Info native I0000 00:00:1765420635.267623     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983233639831 ns.
+2025/12/11 10:37:15.269 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:15.271 27296 587 Info native I0000 00:00:1765420635.271133     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.273 27296 565 Error native E0000 00:00:1765420635.273403     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983133869831
+2025/12/11 10:37:15.273 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.273 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.273 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.370 27296 568 Error native E0000 00:00:1765420635.370176     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983233639831
+2025/12/11 10:37:15.370 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.370 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.370 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.370 27296 569 Info native I0000 00:00:1765420635.370191     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983333409831 ns.
+2025/12/11 10:37:15.370 27296 587 Info native I0000 00:00:1765420635.370847     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.468 27296 561 Error native E0000 00:00:1765420635.468331     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983333409831
+2025/12/11 10:37:15.468 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.468 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.468 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.490 27296 569 Info native I0000 00:00:1765420635.490817     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983466436498 ns.
+2025/12/11 10:37:15.491 27296 587 Info native I0000 00:00:1765420635.491348     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.555 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:15.585 27296 566 Error native E0000 00:00:1765420635.585653     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983466436498
+2025/12/11 10:37:15.585 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.585 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.585 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.607 27296 569 Info native I0000 00:00:1765420635.607440     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983566206498 ns.
+2025/12/11 10:37:15.609 27296 587 Info native I0000 00:00:1765420635.608965     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.688 27296 569 Info native I0000 00:00:1765420635.688705     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983665976498 ns.
+2025/12/11 10:37:15.689 27296 587 Info native I0000 00:00:1765420635.689067     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.703 27296 564 Error native E0000 00:00:1765420635.703816     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983566206498
+2025/12/11 10:37:15.703 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.703 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.703 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.801 27296 565 Error native E0000 00:00:1765420635.801147     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983665976498
+2025/12/11 10:37:15.801 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.801 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.801 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.812 27296 569 Info native I0000 00:00:1765420635.812850     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983765746498 ns.
+2025/12/11 10:37:15.813 27296 587 Info native I0000 00:00:1765420635.813697     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:15.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 3s(f:0 m:0 s:0 k:0 z:3001) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:15.847 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:15.908 27296 564 Error native E0000 00:00:1765420635.908742     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983765746498
+2025/12/11 10:37:15.908 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:15.908 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:15.908 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:15.924 27296 569 Info native I0000 00:00:1765420635.924189     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983898773165 ns.
+2025/12/11 10:37:15.924 27296 587 Info native I0000 00:00:1765420635.924750     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.020 27296 566 Error native E0000 00:00:1765420636.020293     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983898773165
+2025/12/11 10:37:16.020 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.020 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.020 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.029 27296 569 Info native I0000 00:00:1765420636.029124     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7983998543165 ns.
+2025/12/11 10:37:16.029 27296 587 Info native I0000 00:00:1765420636.029540     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.123 27296 561 Error native E0000 00:00:1765420636.123725     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7983998543165
+2025/12/11 10:37:16.123 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.123 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.123 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.125 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:16.162 27296 541 Info native I0000 00:00:1765420636.162216     541 performance_monitor.cc:116] Event: FeatureExtraction is taking too long, it took 110.081ms
+2025/12/11 10:37:16.166 27296 569 Info native I0000 00:00:1765420636.166186     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984131569831 ns.
+2025/12/11 10:37:16.166 27296 587 Info native I0000 00:00:1765420636.166741     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.259 27296 566 Error native E0000 00:00:1765420636.259747     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984131569831
+2025/12/11 10:37:16.259 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.259 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.259 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.266 27296 569 Info native I0000 00:00:1765420636.266244     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984231339831 ns.
+2025/12/11 10:37:16.268 27296 587 Info native I0000 00:00:1765420636.268858     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.353 27296 569 Info native I0000 00:00:1765420636.353520     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984331109831 ns.
+2025/12/11 10:37:16.354 27296 587 Info native I0000 00:00:1765420636.354003     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.367 27296 564 Error native E0000 00:00:1765420636.367101     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984231339831
+2025/12/11 10:37:16.367 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.367 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.367 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.403 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:16.455 27296 569 Info native I0000 00:00:1765420636.455786     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984430879831 ns.
+2025/12/11 10:37:16.456 27296 587 Info native I0000 00:00:1765420636.456164     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.462 27296 566 Error native E0000 00:00:1765420636.462506     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984331109831
+2025/12/11 10:37:16.462 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.462 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.462 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.557 27296 569 Info native I0000 00:00:1765420636.557530     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984530649831 ns.
+2025/12/11 10:37:16.558 27296 587 Info native I0000 00:00:1765420636.558815     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.565 27296 561 Error native E0000 00:00:1765420636.565520     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984430879831
+2025/12/11 10:37:16.565 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.565 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.565 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.656 27296 569 Info native I0000 00:00:1765420636.656599     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984630419831 ns.
+2025/12/11 10:37:16.656 27296 587 Info native I0000 00:00:1765420636.656922     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.664 27296 565 Error native E0000 00:00:1765420636.664920     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984530649831
+2025/12/11 10:37:16.664 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.664 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.664 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.703 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:16.755 27296 569 Info native I0000 00:00:1765420636.755483     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984730189831 ns.
+2025/12/11 10:37:16.755 27296 587 Info native I0000 00:00:1765420636.755824     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.766 27296 568 Error native E0000 00:00:1765420636.766024     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984630419831
+2025/12/11 10:37:16.766 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.766 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.766 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.845 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 4s(f:0 m:0 s:0 k:0 z:4000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:16.850 27296 569 Info native I0000 00:00:1765420636.850495     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984829959831 ns.
+2025/12/11 10:37:16.851 27296 587 Info native I0000 00:00:1765420636.851663     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.863 27296 565 Error native E0000 00:00:1765420636.863724     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984730189831
+2025/12/11 10:37:16.863 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.863 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.863 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:16.956 27296 569 Info native I0000 00:00:1765420636.956769     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7984929729831 ns.
+2025/12/11 10:37:16.957 27296 587 Info native I0000 00:00:1765420636.957253     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:16.964 27296 567 Error native E0000 00:00:1765420636.964522     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984829959831
+2025/12/11 10:37:16.964 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:16.964 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:16.964 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.007 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:17.060 27296 569 Info native I0000 00:00:1765420637.060109     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985029499831 ns.
+2025/12/11 10:37:17.060 27296 587 Info native I0000 00:00:1765420637.060578     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.064 27296 568 Error native E0000 00:00:1765420637.064397     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7984929729831
+2025/12/11 10:37:17.064 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.064 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.064 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.154 27296 569 Info native I0000 00:00:1765420637.154870     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985129269831 ns.
+2025/12/11 10:37:17.155 27296 587 Info native I0000 00:00:1765420637.155569     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.160 27296 566 Error native E0000 00:00:1765420637.160297     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985029499831
+2025/12/11 10:37:17.160 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.160 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.160 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.276 27296 567 Error native E0000 00:00:1765420637.276838     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985129269831
+2025/12/11 10:37:17.276 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.276 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.276 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.281 27296 569 Info native I0000 00:00:1765420637.281848     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985229039831 ns.
+2025/12/11 10:37:17.282 27296 587 Info native I0000 00:00:1765420637.282468     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.339 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:17.404 27296 569 Info native I0000 00:00:1765420637.404583     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985328809831 ns.
+2025/12/11 10:37:17.406 27296 587 Info native I0000 00:00:1765420637.406929     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.412 27296 565 Error native E0000 00:00:1765420637.412763     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985229039831
+2025/12/11 10:37:17.412 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.412 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.412 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.457 27296 569 Info native I0000 00:00:1765420637.457336     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985428579831 ns.
+2025/12/11 10:37:17.457 27296 587 Info native I0000 00:00:1765420637.457920     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.520 27296 567 Error native E0000 00:00:1765420637.520576     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985328809831
+2025/12/11 10:37:17.520 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.520 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.520 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.568 27296 569 Info native I0000 00:00:1765420637.568826     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985528349831 ns.
+2025/12/11 10:37:17.569 27296 587 Info native I0000 00:00:1765420637.569747     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.619 27296 564 Error native E0000 00:00:1765420637.619219     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985428579831
+2025/12/11 10:37:17.619 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.619 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.619 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.665 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:17.691 27296 569 Info native I0000 00:00:1765420637.690911     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985661376498 ns.
+2025/12/11 10:37:17.691 27296 587 Info native I0000 00:00:1765420637.691785     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.712 27296 565 Error native E0000 00:00:1765420637.712730     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985528349831
+2025/12/11 10:37:17.712 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.712 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.712 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.781 27296 569 Info native I0000 00:00:1765420637.781131     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985761146498 ns.
+2025/12/11 10:37:17.782 27296 587 Info native I0000 00:00:1765420637.781991     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.811 27296 567 Error native E0000 00:00:1765420637.811153     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985661376498
+2025/12/11 10:37:17.811 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.811 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.811 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.846 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 5s(f:0 m:0 s:0 k:0 z:5000) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:17.893 27296 569 Info native I0000 00:00:1765420637.893000     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985860916498 ns.
+2025/12/11 10:37:17.893 27296 587 Info native I0000 00:00:1765420637.893404     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:17.911 27296 566 Error native E0000 00:00:1765420637.910989     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985761146498
+2025/12/11 10:37:17.911 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:17.911 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:17.911 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:17.964 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:17.997 27296 569 Info native I0000 00:00:1765420637.997416     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7985960686498 ns.
+2025/12/11 10:37:17.998 27296 587 Info native I0000 00:00:1765420637.998373     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.011 27296 568 Error native E0000 00:00:1765420638.011300     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985860916498
+2025/12/11 10:37:18.011 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.011 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.011 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.083 27296 569 Info native I0000 00:00:1765420638.083736     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986060456498 ns.
+2025/12/11 10:37:18.084 27296 587 Info native I0000 00:00:1765420638.084385     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.109 27296 567 Error native E0000 00:00:1765420638.109751     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7985960686498
+2025/12/11 10:37:18.109 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.109 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.109 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.190 27296 569 Info native I0000 00:00:1765420638.189950     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986160226498 ns.
+2025/12/11 10:37:18.190 27296 587 Info native I0000 00:00:1765420638.190867     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.212 27296 561 Error native E0000 00:00:1765420638.211955     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986060456498
+2025/12/11 10:37:18.212 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.212 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.212 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.272 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:18.313 27296 569 Info native I0000 00:00:1765420638.313656     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986259996498 ns.
+2025/12/11 10:37:18.315 27296 587 Info native I0000 00:00:1765420638.315724     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.317 27296 565 Error native E0000 00:00:1765420638.316994     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986160226498
+2025/12/11 10:37:18.317 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.317 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.317 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.388 27296 569 Info native I0000 00:00:1765420638.388260     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986359766498 ns.
+2025/12/11 10:37:18.389 27296 587 Info native I0000 00:00:1765420638.388990     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.420 27296 566 Error native E0000 00:00:1765420638.420208     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986259996498
+2025/12/11 10:37:18.420 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.420 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.420 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.496 27296 569 Info native I0000 00:00:1765420638.495146     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986459536498 ns.
+2025/12/11 10:37:18.497 27296 587 Info native I0000 00:00:1765420638.496966     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.523 27296 567 Error native E0000 00:00:1765420638.523529     567 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986359766498
+2025/12/11 10:37:18.523 27296 567 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.523 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.523 27296 567 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.594 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:18.601 27296 569 Info native I0000 00:00:1765420638.601015     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986559306498 ns.
+2025/12/11 10:37:18.618 27296 587 Info native I0000 00:00:1765420638.618269     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.624 27296 568 Error native E0000 00:00:1765420638.624300     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986459536498
+2025/12/11 10:37:18.624 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.624 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.624 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.682 27296 569 Info native I0000 00:00:1765420638.682308     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986659076498 ns.
+2025/12/11 10:37:18.683 27296 587 Info native I0000 00:00:1765420638.683368     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.722 27296 564 Error native E0000 00:00:1765420638.722316     564 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986559306498
+2025/12/11 10:37:18.722 27296 564 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.722 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.722 27296 564 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.792 27296 569 Info native I0000 00:00:1765420638.792585     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986758846498 ns.
+2025/12/11 10:37:18.793 27296 587 Info native I0000 00:00:1765420638.793043     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.821 27296 566 Error native E0000 00:00:1765420638.821663     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986659076498
+2025/12/11 10:37:18.821 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.821 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.821 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.855 27296 348 Debug AudioTrackImpl [audioTrackData][zero] 6s(f:0 m:0 s:0 k:0 z:6010) : pid 27296 uid 10382 sessionId 1249 sr 24000 ch 2 fmt 5
+2025/12/11 10:37:18.888 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:18.900 27296 569 Info native I0000 00:00:1765420638.900843     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986858616498 ns.
+2025/12/11 10:37:18.901 27296 587 Info native I0000 00:00:1765420638.901356     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:18.928 27296 568 Error native E0000 00:00:1765420638.928111     568 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986758846498
+2025/12/11 10:37:18.928 27296 568 Error native === Source Location Trace: ===
+2025/12/11 10:37:18.928 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:18.928 27296 568 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:18.983 27296 569 Info native I0000 00:00:1765420638.983671     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7986958386498 ns.
+2025/12/11 10:37:18.984 27296 587 Info native I0000 00:00:1765420638.984080     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:19.026 27296 561 Error native E0000 00:00:1765420639.026779     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986858616498
+2025/12/11 10:37:19.026 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:19.026 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:19.026 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:19.085 27296 569 Info native I0000 00:00:1765420639.085823     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7987058156498 ns.
+2025/12/11 10:37:19.088 27296 587 Info native I0000 00:00:1765420639.088244     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:19.122 27296 566 Error native E0000 00:00:1765420639.122814     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7986958386498
+2025/12/11 10:37:19.122 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:19.122 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:19.122 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:19.189 27296 32714 Warn qdgralloc getInterlacedFlag: getMetaData returned -22, defaulting to interlaced_flag = 0
+2025/12/11 10:37:19.200 27296 569 Info native I0000 00:00:1765420639.200763     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7987157926498 ns.
+2025/12/11 10:37:19.202 27296 587 Info native I0000 00:00:1765420639.202887     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:19.221 27296 561 Error native E0000 00:00:1765420639.221543     561 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7987058156498
+2025/12/11 10:37:19.221 27296 561 Error native === Source Location Trace: ===
+2025/12/11 10:37:19.221 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:19.221 27296 561 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:19.278 27296 569 Info native I0000 00:00:1765420639.278063     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7987257696498 ns.
+2025/12/11 10:37:19.278 27296 587 Info native I0000 00:00:1765420639.278444     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:19.318 27296 565 Error native E0000 00:00:1765420639.318771     565 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7987157926498
+2025/12/11 10:37:19.318 27296 565 Error native === Source Location Trace: ===
+2025/12/11 10:37:19.318 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:19.318 27296 565 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
+2025/12/11 10:37:19.383 27296 569 Info native I0000 00:00:1765420639.383666     569 vio_estimator.cc:1382] [VioEstimator] [PauseResume] HandleInitializationStage with feature tracks at timestamp: 7987357466498 ns.
+2025/12/11 10:37:19.384 27296 587 Info native I0000 00:00:1765420639.384210     587 data_manager.cc:87] [M] VisualInertialState is kNotTracking. Wait.
+2025/12/11 10:37:19.417 27296 566 Error native E0000 00:00:1765420639.417259     566 motion_tracking_context.cc:2752] NOT_FOUND: Not able to find any depth measurements on feature measurements at timestamp 7987257696498
+2025/12/11 10:37:19.417 27296 566 Error native === Source Location Trace: ===
+2025/12/11 10:37:19.417 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider_utils.cc:407
+2025/12/11 10:37:19.417 27296 566 Error native third_party/arcore/ar/perception/feature_track_ml_depth_provider.cc:218
